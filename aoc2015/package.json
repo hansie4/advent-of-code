@@ -15,11 +15,10 @@
   "author": "Hans Von Gruenigen",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^16.11.6",
+    "@types/node": "^16.18.126",
     "aocrunner": "^1.10.0",
     "prettier": "^2.8.0"
   },
-  "dependencies": {},
   "engines": {
     "node": ">=16.13.0"
   }
