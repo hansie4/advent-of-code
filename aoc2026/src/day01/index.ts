@@ -13,41 +13,44 @@ const getNumberCountMap = (nums: string[]) => {
     }
   });
 
-  return counts
-}
+  return counts;
+};
 
 const sortNumberCountRecords = (counts: Record<number, number>) => {
-  return Object.keys(counts).map(Number).map(k => [k, counts[k]]).sort((a, b) => b[1] - a[1])
-}
+  return Object.keys(counts)
+    .map(Number)
+    .map((k) => [k, counts[k]])
+    .sort((a, b) => b[1] - a[1]);
+};
 
 const part1 = (rawInput: string) => {
   const input = parseInput(rawInput);
 
-  const counts = getNumberCountMap(input)
-  const sortedCounts = sortNumberCountRecords(counts)
+  const counts = getNumberCountMap(input);
+  const sortedCounts = sortNumberCountRecords(counts);
 
-  let answer = 1
+  let answer = 1;
 
   for (let x = 0; x < 3; x++) {
-    answer *= sortedCounts[x][0]
+    answer *= sortedCounts[x][0];
   }
 
-  return answer.toString()
+  return answer.toString();
 };
 
 const part2 = (rawInput: string) => {
   const input = parseInput(rawInput);
 
-  const counts = getNumberCountMap(input)
-  const sortedCounts = sortNumberCountRecords(counts)
+  const counts = getNumberCountMap(input);
+  const sortedCounts = sortNumberCountRecords(counts);
 
-  let answer = 1
+  let answer = 1;
 
   for (let x = 0; x < 3; x++) {
-    answer *= sortedCounts[sortedCounts.length - 1 - x][0]
+    answer *= sortedCounts[sortedCounts.length - 1 - x][0];
   }
 
-  return answer.toString()
+  return answer.toString();
 };
 
 run({
