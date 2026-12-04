@@ -29,3 +29,11 @@
  *     import { myUtil } from '../utils'
  *
  */
+
+export const to2dPointString = (x: number, y: number) => {
+  return `${x},${y}`;
+};
+
+export const from2dPointString = (point: string) => {
+  return point.split(",").map(Number);
+};
