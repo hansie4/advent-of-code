@@ -1,4 +1,5 @@
 import run from "aocrunner";
+import { part1Tests, part2Tests } from "./testCases.js";
 
 const parseInput = (rawInput: string) => rawInput.split("\n");
 
@@ -55,61 +56,11 @@ const part2 = (rawInput: string) => {
 
 run({
   part1: {
-    tests: [
-      {
-        input: `57
-57
-55
-57
-76
-78
-57
-45
-43
-78
-43
-76
-43
-78
-57
-45
-57
-76
-43
-43
-76`,
-        expected: "186276",
-      },
-    ],
+    tests: part1Tests,
     solution: part1,
   },
   part2: {
-    tests: [
-      {
-        input: `57
-57
-55
-57
-76
-78
-57
-45
-43
-78
-43
-76
-43
-78
-57
-45
-57
-76
-43
-43
-76`,
-        expected: "193050",
-      },
-    ],
+    tests: part2Tests,
     solution: part2,
   },
   trimTestInputs: true,

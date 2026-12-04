@@ -8,13 +8,13 @@
         "solved": true,
         "result": "228101132",
         "attempts": [],
-        "time": 0.184375
+        "time": 0.347792
       },
       "part2": {
         "solved": true,
         "result": "82294380",
         "attempts": [],
-        "time": 0.122709
+        "time": 0.124292
       }
     },
     {
@@ -22,13 +22,13 @@
         "solved": true,
         "result": "3895",
         "attempts": [],
-        "time": 0.040208
+        "time": 0.03775
       },
       "part2": {
         "solved": true,
         "result": "6337",
         "attempts": [],
-        "time": 0.5715
+        "time": 0.599375
       }
     },
     {
@@ -36,13 +36,13 @@
         "solved": true,
         "result": "327",
         "attempts": [],
-        "time": 5.634875
+        "time": 5.87575
       },
       "part2": {
         "solved": true,
         "result": "1242",
         "attempts": [],
-        "time": 310.238667
+        "time": 330.392541
       }
     },
     {

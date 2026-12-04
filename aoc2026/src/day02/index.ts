@@ -1,4 +1,5 @@
 import run from "aocrunner";
+import { part1Tests, part2Tests } from "./testCases.js";
 
 const STARTING_WAYPOINT = "r";
 
@@ -144,37 +145,11 @@ const part2 = (rawInput: string) => {
 
 run({
   part1: {
-    tests: [
-      {
-        input: `roygbv`,
-        expected: "11",
-      },
-      {
-        input: `vbgyor`,
-        expected: "30",
-      },
-      {
-        input: `vvvvvv`,
-        expected: "35",
-      },
-    ],
+    tests: part1Tests,
     solution: part1,
   },
   part2: {
-    tests: [
-      {
-        input: `vrvbvg`,
-        expected: "33",
-      },
-      {
-        input: `groovyyoyo`,
-        expected: "55",
-      },
-      {
-        input: `roygbvroygbvroygbv`,
-        expected: "103",
-      },
-    ],
+    tests: part2Tests,
     solution: part2,
   },
   trimTestInputs: true,

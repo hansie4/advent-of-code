@@ -1,5 +1,6 @@
 import run from "aocrunner";
 import { from2dPointString, to2dPointString } from "../utils/index.js";
+import { part1Tests, part2Tests } from "./testCases.js";
 
 const parseInput = (rawInput: string) => rawInput.split("\n");
 
@@ -116,166 +117,11 @@ const part2 = (rawInput: string) => {
 
 run({
   part1: {
-    tests: [
-      {
-        input: `#...#
-.....
-.....
-.....
-#...#`,
-        expected: "1",
-      },
-      {
-        input: `.#..#
-.....
-.....
-.#..#
-.....`,
-        expected: "1",
-      },
-      {
-        input: `.....
-.....
-.##..
-.##..
-.....`,
-        expected: "1",
-      },
-      {
-        input: `#.###
-.##.#
-##.##
-.#.#.
-.##.#`,
-        expected: "1",
-      },
-      {
-        input: `#..#
-.##.
-.##.
-#..#`,
-        expected: "2",
-      },
-      {
-        input: `#...#
-.....
-..#.#
-.....
-#.#.#`,
-        expected: "2",
-      },
-      {
-        input: `#...#..
-.......
-..#...#
-.......
-#...#..
-.......
-..#...#`,
-        expected: "2",
-      },
-      {
-        input: `.##..
-.##.#
-.....
-#.##.
-..##.`,
-        expected: "2",
-      },
-      {
-        input: `#.#.#
-.....
-#.#.#
-.....
-#.#.#`,
-        expected: "5",
-      },
-      {
-        input: `#####
-#####
-#####
-#####
-#####`,
-        expected: "30",
-      },
-    ],
+    tests: part1Tests,
     solution: part1,
   },
   part2: {
-    tests: [
-      {
-        input: `#...#
-.....
-.....
-.....
-#...#`,
-        expected: "1",
-      },
-      {
-        input: `.#...
-....#
-.....
-#....
-...#.`,
-        expected: "1",
-      },
-      {
-        input: `..#..
-.....
-#...#
-.....
-..#..`,
-        expected: "1",
-      },
-      {
-        input: `....#..
-.......
-#......
-.......
-......#
-.......
-..#....`,
-        expected: "1",
-      },
-      {
-        input: `#..#..#
-.......
-.......
-#..#..#
-.......
-.......
-#..#..#`,
-        expected: "6",
-      },
-      {
-        input: `..#....
-....#..
-.#....#
-...#...
-#....#.
-..#....
-....#..`,
-        expected: "6",
-      },
-      {
-        input: `#.###
-.##.#
-##.##
-.#.#.
-.##.#`,
-        expected: "5",
-      },
-      {
-        input: `#######
-#######
-#######
-#######
-#######
-#######
-#######`,
-        expected: "196",
-      },
-    ],
+    tests: part2Tests,
     solution: part2,
   },
   trimTestInputs: true,
