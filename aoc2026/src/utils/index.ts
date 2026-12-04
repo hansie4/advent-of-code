@@ -30,6 +30,8 @@
  *
  */
 
+export const grid = (input: string) => input.trim().replace(/^[ \t]+/gm, "");
+
 export const to2dPointString = (x: number, y: number) => {
   return `${x},${y}`;
 };

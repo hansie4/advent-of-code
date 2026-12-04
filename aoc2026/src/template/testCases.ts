@@ -1,4 +1,4 @@
-const grid = (input: string) => input.trim().replace(/^[ \t]+/gm, "");
+import { grid } from "../utils/index.js";
 
 export const part1Tests = [
   // {
@@ -13,11 +13,7 @@ export const part1Tests = [
 
 export const part2Tests = [
   // {
-  //   input: grid(`
-  //     ...
-  //     ...
-  //     ...
-  //   `),
+  //   input: '',
   //   expected: "",
   // },
 ];
