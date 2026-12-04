@@ -14,7 +14,7 @@
 [![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](src/day01)
 [![Day](https://badgen.net/badge/02/%E2%98%85%E2%98%85/green)](src/day02)
 [![Day](https://badgen.net/badge/03/%E2%98%85%E2%98%85/green)](src/day03)
-![Day](https://badgen.net/badge/04/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/04/%E2%98%85%E2%98%85/green)](src/day04)
 ![Day](https://badgen.net/badge/05/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/06/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/07/%E2%98%86%E2%98%86/gray)
@@ -69,30 +69,30 @@ npm start 1
 
 ```
 Day 01
-Time part 1: 0.184ms
-Time part 2: 0.123ms
-Both parts: 0.307ms
+Time part 1: 0.348ms
+Time part 2: 0.124ms
+Both parts: 0.472ms
 ```
 
 ```
 Day 02
-Time part 1: 0.04ms
-Time part 2: 0.572ms
-Both parts: 0.612ms
+Time part 1: 0.038ms
+Time part 2: 0.599ms
+Both parts: 0.637ms
 ```
 
 ```
 Day 03
-Time part 1: 5.635ms
-Time part 2: 310.239ms
-Both parts: 315.874ms
+Time part 1: 5.876ms
+Time part 2: 330.393ms
+Both parts: 336.268ms
 ```
 
 ```
 Day 04
-Time part 1: -
-Time part 2: -
-Both parts: -
+Time part 1: 3.11ms
+Time part 2: 14.371ms
+Both parts: 17.481ms
 ```
 
 ```
@@ -243,8 +243,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 6/50
-Total time: 316.792ms
+Total stars: 8/50
+Total time: 354.858ms
 ```
 
 <!--/RESULTS-->
