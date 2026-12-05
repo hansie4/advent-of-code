@@ -12,7 +12,8 @@
     "allowSyntheticDefaultImports": true,
     "moduleResolution": "node16",
     "forceConsistentCasingInFileNames": true,
-    "importHelpers": true
+    "importHelpers": true,
+    "lib": ["ES2021"]
   },
   "include": [
     "src"
