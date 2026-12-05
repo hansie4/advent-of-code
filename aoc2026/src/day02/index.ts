@@ -54,15 +54,6 @@ const DISTANCE_MAP: Record<string, Record<string, number>> = {
   },
 };
 
-const PT2_PRIORITIES = {
-  r: ["r", "v", "b", "g", "y", "o"],
-  o: ["o", "r", "v", "b", "g", "y"],
-  y: ["y", "o", "r", "v", "b", "g"],
-  g: ["g", "y", "o", "r", "v", "b"],
-  b: ["b", "g", "y", "o", "r", "v"],
-  v: ["v", "b", "g", "y", "o", "r"],
-};
-
 const parseInput = (rawInput: string) => rawInput;
 
 const getInstructionCountMap = (instructions: string) => {
