@@ -39,3 +39,9 @@ export const to2dPointString = (x: number, y: number) => {
 export const from2dPointString = (point: string) => {
   return point.split(",").map(Number);
 };
+
+export const printGrid = (grid: any[][]) => {
+  for (const r of grid) {
+    console.log(r);
+  }
+};
