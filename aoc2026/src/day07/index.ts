@@ -8,6 +8,12 @@ enum Actions {
   OFFSET
 }
 
+type TreeNode = {
+  value: string,
+  children: TreeNode[],
+  position: { x: number, y: number } | null
+}
+
 const parseInput = (rawInput: string) => rawInput.split("\n");
 
 const constructCoordinateMap = (lines: string[]): Record<string, { action: Actions, value: { x: number, y: number } | string[] | { offset: { x: number, y: number }, from: string } }> => {
@@ -89,11 +95,7 @@ const part1 = (rawInput: string) => {
 const part2 = (rawInput: string) => {
   const input = parseInput(rawInput);
 
-  const coordinateMap = constructCoordinateMap(input)
-
-  const xCoords = getCoord("X", coordinateMap)
-
-  return to2dPointString(xCoords.x, xCoords.y);
+  return;
 };
 
 run({
