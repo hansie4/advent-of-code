@@ -111,9 +111,9 @@ Both parts: 26.56ms
 
 ```
 Day 07
-Time part 1: 0.599ms
+Time part 1: 0.595ms
 Time part 2: -
-Both parts: 0.599ms
+Both parts: 0.595ms
 ```
 
 ```
@@ -243,8 +243,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 13/50
-Total time: 387.979ms
+Total stars: 14/50
+Total time: 393.763ms
 ```
 
 <!--/RESULTS-->
