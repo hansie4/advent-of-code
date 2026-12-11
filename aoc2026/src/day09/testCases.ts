@@ -33,7 +33,7 @@ export const part1Tests = [
       |#|
       L-J
     `),
-    expected: "50104"
+    expected: "50104",
   },
 ];
 
